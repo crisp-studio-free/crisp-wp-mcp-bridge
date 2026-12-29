@@ -1,0 +1,3 @@
+# Crisp WP MCP Bridge
+
+Initializing...

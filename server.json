@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.crisp-studio-free/crisp-wp-mcp-bridge",
+  "title": "Crisp WP MCP Bridge",
+  "description": "Read-only local MCP server for WordPress: list and read posts and pages with a scoped bearer token.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/crisp-studio-free/crisp-wp-mcp-bridge",
+    "source": "github",
+    "id": "1516414548"
+  },
+  "websiteUrl": "https://crisp-studio-hub.pages.dev/crisp-wp-mcp-bridge/demo/"
+}

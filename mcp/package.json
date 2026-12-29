@@ -1,0 +1,14 @@
+{
+  "name": "crisp-wp-mcp-bridge-free",
+  "version": "1.0.0",
+  "description": "Free read-only local stdio MCP server for Crisp WP MCP Bridge — lets AI assistants inspect WordPress posts and pages.",
+  "type": "module",
+  "bin": {
+    "crisp-wp-mcp-bridge-free": "server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "GPL-2.0-or-later",
+  "private": true
+}

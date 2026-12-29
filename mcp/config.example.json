@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "crisp-wp-mcp-bridge": {
+      "command": "node",
+      "args": ["/absolute/path/to/crisp-wp-mcp-bridge/free/mcp/server.mjs"],
+      "env": {
+        "CWMB_WP_URL": "https://your-wordpress-site.example",
+        "CWMB_WP_TOKEN": "cwmb_your_read_only_token"
+      }
+    }
+  }
+}

@@ -1,0 +1,534 @@
+/* Crisp WP MCP Bridge — WP Admin screens */
+
+.cwmb-wrap {
+	max-width: 1180px;
+}
+
+.cwmb-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px 24px;
+	flex-wrap: wrap;
+	margin: 10px 0 14px;
+}
+
+.cwmb-head h1 {
+	margin: 0;
+	padding: 0;
+}
+
+.cwmb-head-meta {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.cwmb-rest-url {
+	font-size: 12px;
+	padding: 3px 8px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 3px;
+}
+
+.cwmb-pill {
+	display: inline-block;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.4;
+	padding: 3px 10px;
+	border-radius: 999px;
+	border: 1px solid transparent;
+	white-space: nowrap;
+}
+
+.cwmb-pill-ok {
+	color: #00450c;
+	background: #edfaef;
+	border-color: #a7d8ae;
+}
+
+.cwmb-pill-warn {
+	color: #6b3f00;
+	background: #fcf3e4;
+	border-color: #e3c28a;
+}
+
+.cwmb-pill-link {
+	font-size: 12px;
+}
+
+.cwmb-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	padding: 18px 22px;
+	margin: 16px 0;
+}
+
+.cwmb-card h2 {
+	margin-top: 0;
+}
+
+.cwmb-onboard ol {
+	margin: 8px 0 12px 20px;
+}
+
+.cwmb-onboard li {
+	margin-bottom: 4px;
+}
+
+.cwmb-code {
+	background: #1d2327;
+	color: #e6ecef;
+	padding: 12px 14px;
+	border-radius: 4px;
+	overflow-x: auto;
+	font-size: 12px;
+	line-height: 1.55;
+	white-space: pre;
+}
+
+.cwmb-tabs {
+	display: flex;
+	gap: 4px;
+	border-bottom: 1px solid #c3c4c7;
+	margin: 18px 0 0;
+}
+
+.cwmb-tab {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 14px;
+	text-decoration: none;
+	color: #50575e;
+	font-weight: 500;
+	border-bottom: 2px solid transparent;
+	margin-bottom: -1px;
+}
+
+.cwmb-tab:hover {
+	color: #1d2327;
+}
+
+.cwmb-tab.is-active {
+	color: #1d2327;
+	border-bottom-color: #2271b1;
+	font-weight: 600;
+}
+
+.cwmb-tab-count {
+	display: inline-block;
+	min-width: 20px;
+	padding: 0 6px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	color: #50575e;
+	font-size: 11px;
+	text-align: center;
+}
+
+.cwmb-tab.is-active .cwmb-tab-count {
+	background: #2271b1;
+	color: #fff;
+}
+
+.cwmb-table {
+	margin-top: 12px;
+	border-collapse: collapse;
+}
+
+.cwmb-table td,
+.cwmb-table th {
+	vertical-align: top;
+}
+
+.cwmb-col-id {
+	width: 52px;
+}
+
+.cwmb-col-type {
+	width: 118px;
+}
+
+.cwmb-col-date {
+	width: 130px;
+}
+
+.cwmb-col-actions {
+	width: 210px;
+}
+
+.cwmb-sub {
+	color: #646970;
+	font-size: 12px;
+	margin-top: 2px;
+}
+
+.cwmb-muted {
+	color: #8c8f94;
+	font-style: italic;
+}
+
+.cwmb-warn-text {
+	color: #8a4b00;
+}
+
+.cwmb-badge {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 1.6;
+	padding: 1px 8px;
+	border-radius: 3px;
+	color: #1d2327;
+	background: #f0f0f1;
+	border-left: 3px solid #8c8f94;
+	white-space: nowrap;
+}
+
+.cwmb-badge-post_edit {
+	border-left-color: #2271b1;
+}
+
+.cwmb-badge-seo_meta {
+	border-left-color: #008a20;
+}
+
+.cwmb-badge-schema {
+	border-left-color: #7b4fa0;
+}
+
+.cwmb-badge-redirect {
+	border-left-color: #b26200;
+}
+
+.cwmb-status {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 1px 8px;
+	border-radius: 3px;
+	background: #f0f0f1;
+	color: #50575e;
+	white-space: nowrap;
+}
+
+.cwmb-status-pending {
+	background: #fcf3e4;
+	color: #6b3f00;
+}
+
+.cwmb-status-approved {
+	background: #edfaef;
+	color: #00450c;
+}
+
+.cwmb-status-rejected {
+	background: #fcebea;
+	color: #7a0b0b;
+}
+
+.cwmb-status-undone,
+.cwmb-status-expired {
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.cwmb-actions {
+	white-space: nowrap;
+}
+
+.cwmb-actions .button {
+	margin: 0 4px 4px 0;
+}
+
+.cwmb-inline-form {
+	display: inline;
+}
+
+.cwmb-btn-undo {
+	color: #8a4b00 !important;
+	border-color: #e3c28a !important;
+	background: #fcf3e4 !important;
+}
+
+.cwmb-btn-undo:hover {
+	background: #f8e7c8 !important;
+}
+
+.cwmb-btn-danger {
+	color: #b32d2e !important;
+	border-color: #e6a7a7 !important;
+}
+
+.cwmb-draft-head h2 {
+	display: inline;
+	font-size: 18px;
+	margin: 0 8px 0 0;
+}
+
+.cwmb-draft-title {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-bottom: 12px;
+}
+
+.cwmb-meta-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+	gap: 10px 18px;
+	border-top: 1px solid #f0f0f1;
+	padding-top: 12px;
+	font-size: 13px;
+}
+
+.cwmb-meta-grid > div > span:first-child {
+	display: block;
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #646970;
+	margin-bottom: 2px;
+}
+
+.cwmb-rationale {
+	margin: 14px 0 0;
+	padding: 10px 14px;
+	border-left: 3px solid #2271b1;
+	background: #f6f9fc;
+}
+
+.cwmb-rationale p {
+	margin: 4px 0 0;
+}
+
+.cwmb-inline-notice {
+	margin: 12px 0 !important;
+}
+
+.cwmb-diff-card h3,
+.cwmb-decision h3,
+.cwmb-result h3 {
+	margin-top: 0;
+}
+
+.cwmb-diff-field {
+	margin-bottom: 22px;
+}
+
+.cwmb-diff-field h4 {
+	margin: 0 0 6px;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #50575e;
+}
+
+.cwmb-diff-same {
+	color: #646970;
+	font-style: italic;
+}
+
+.cwmb-diff-fallback,
+.cwmb-json-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+}
+
+.cwmb-diff-fallback pre,
+.cwmb-json {
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 3px;
+	padding: 10px 12px;
+	overflow-x: auto;
+	font-size: 12px;
+	line-height: 1.55;
+	margin: 0;
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.cwmb-json-grid h4 {
+	margin: 0 0 6px;
+	font-size: 13px;
+}
+
+/* WordPress wp_text_diff output */
+.cwmb-diff-card table.diff {
+	width: 100%;
+	border-collapse: collapse;
+	background: #fff;
+	margin: 0;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+	table-layout: fixed;
+}
+
+.cwmb-diff-card table.diff td {
+	padding: 4px 8px;
+	vertical-align: top;
+	border-top: 1px solid #f0f0f1;
+	word-break: break-word;
+}
+
+.cwmb-diff-card table.diff .diff-title {
+	background: #f6f7f7;
+	font-weight: 600;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.cwmb-diff-card table.diff del {
+	background: #ffd7d5;
+	text-decoration: none;
+}
+
+.cwmb-diff-card table.diff ins {
+	background: #d1f0d3;
+	text-decoration: none;
+}
+
+.cwmb-diff-card table.diff td.diff-deletedline {
+	background: #fff5f4;
+}
+
+.cwmb-diff-card table.diff td.diff-addedline {
+	background: #f4fbf5;
+}
+
+.cwmb-diff-card table.diff .diff-context {
+	color: #646970;
+}
+
+.cwmb-kv {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.cwmb-kv th,
+.cwmb-kv td {
+	text-align: left;
+	padding: 7px 10px;
+	border-top: 1px solid #f0f0f1;
+	vertical-align: top;
+}
+
+.cwmb-kv th {
+	width: 170px;
+	font-weight: 600;
+	color: #50575e;
+}
+
+.cwmb-kv tr:first-child th,
+.cwmb-kv tr:first-child td {
+	border-top: 0;
+}
+
+.cwmb-endpoints th {
+	width: 190px;
+}
+
+.cwmb-seo-table .cwmb-row-changed td {
+	background: #f6f9fc;
+}
+
+.cwmb-decision-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 24px;
+	margin-top: 10px;
+}
+
+.cwmb-decision-grid label {
+	display: block;
+	margin-bottom: 6px;
+}
+
+.cwmb-decision-grid textarea {
+	margin-bottom: 8px;
+}
+
+.cwmb-undo-row {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-top: 10px;
+}
+
+.cwmb-token-reveal {
+	border-color: #e3c28a;
+	background: #fffaf0;
+}
+
+.cwmb-token-box {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+	margin-top: 10px;
+}
+
+.cwmb-token-box code {
+	font-size: 14px;
+	padding: 8px 12px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+	word-break: break-all;
+	user-select: all;
+}
+
+.cwmb-scope-list label {
+	display: block;
+	margin-bottom: 6px;
+}
+
+.cwmb-check {
+	margin-right: 14px;
+}
+
+.cwmb-filter {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+	margin: 8px 0;
+}
+
+.cwmb-license-actions {
+	display: flex;
+	gap: 10px;
+	margin-top: 12px;
+}
+
+.cwmb-empty h2 {
+	margin-bottom: 4px;
+}
+
+.cwmb-notes ul {
+	list-style: disc;
+	margin-left: 20px;
+}
+
+@media (max-width: 782px) {
+	.cwmb-decision-grid,
+	.cwmb-diff-fallback,
+	.cwmb-json-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.cwmb-col-actions,
+	.cwmb-col-date {
+		width: auto;
+	}
+}

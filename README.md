@@ -4,16 +4,33 @@
 
 This repository is the **Free edition** of Crisp WP MCP Bridge v1.0.0: a read-only WordPress plugin (WordPress 6.4+, PHP 8.0+) plus a zero-dependency local stdio MCP server (Node.js 18+). It can only read. It has no write routes.
 
-- **Live demo (offline WP Admin workflow):** https://crisp-studio-hub.pages.dev/crisp-wp-mcp-bridge/demo/
-- **Product page:** https://crisp-studio-hub.pages.dev/p/crisp-wp-mcp-bridge/
-- **Pro / lifetime:** the staging queue, snapshot approve, one-click undo, SEO meta, JSON-LD schema, redirects, the audit log and all 8 MCP tools — **US$39 once**, up to 5 site activations, licence key prefix `CWMB-` → [buy on Polar](https://buy.polar.sh/polar_cl_A416z45SfGHUyNDaRf8l28XY75Ar19I5Iblby1Usj7X)
+**Why Pro is different — Preview → Approve → One-click Undo.** In the Pro edition an AI client can only *propose* changes. Every proposal waits in a staging queue; WP Admin shows a before/after diff; Approve saves a snapshot first and only then applies the change; one-click Undo restores that snapshot. The REST API has no approve, reject, publish or undo route. The four steps are spelled out [below](#how-the-pro-edition-keeps-ai-edits-safe-preview--approve--one-click-undo).
+
+## Try it → Live demo → Pro ($39)
+
+| Step | Where | What you get |
+| --- | --- | --- |
+| 1. Free — this repository | [`plugin/`](plugin/crisp-wp-mcp-bridge) · [`mcp/`](mcp) · [Install](#install) | Read-only WordPress plugin + 2-tool MCP server (`wp_list_content`, `wp_get_content`). No licence key. |
+| 2. Live demo | [Open the WP Admin workflow demo](https://crisp-studio-hub.pages.dev/crisp-wp-mcp-bridge/demo/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge) | Offline walkthrough of Preview → Approve → Undo |
+| 3. Product page | [crisp-studio-hub.pages.dev/p/crisp-wp-mcp-bridge/](https://crisp-studio-hub.pages.dev/p/crisp-wp-mcp-bridge/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge) | Full contents, requirements, licence and refund terms |
+| 4. Pro — US$39 one-time | [Buy on Polar](https://buy.polar.sh/polar_cl_A416z45SfGHUyNDaRf8l28XY75Ar19I5Iblby1Usj7X?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge) · [Buy on Gumroad](https://8563461999652.gumroad.com/l/crisp-wp-mcp-bridge?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge) | Staging queue, snapshot approve, one-click undo, SEO meta, JSON-LD schema, redirects, audit log and all 8 MCP tools |
+
+- **Buying on Polar** ($39) gives you a `CWMB-` licence key — up to 5 site activations, self-serve deactivation in the Polar customer portal — and the ZIP is in your Polar receipt and customer portal.
+- **Buying on Gumroad** ($39) gives you the full edition as one unlocked ZIP: no licence key, no activation step, no outbound licence call.
 - **Version:** 1.0.0 · **Free tools:** 2 read-only MCP tools · **Runtime dependencies:** none (Node 18+)
+- **Support:** a27685608@gmail.com · [CS Crisp Studio store](https://crisp-studio-hub.pages.dev/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge)
 
 ---
 
 ## How the Pro edition keeps AI edits safe: Preview → Approve → One-click Undo
 
 The idea behind Crisp WP MCP Bridge is that an AI client should never be able to change a live WordPress site by itself. In the Pro edition:
+
+```
+MCP client ──▶ local MCP server ──HTTPS + cwmb_ token──▶ WordPress REST (/wp-json/crisp-mcp/v1/)
+                                                            │ writes only to the staging table
+                                          WP Admin → Preview → Approve → Undo
+```
 
 1. **Propose.** The AI calls an MCP tool such as `wp_propose_post_edit`, `wp_propose_seo_meta`, `wp_propose_schema` or `wp_propose_redirect`. The proposal is validated, sanitized and written to a staging table (`wp_crisp_mcp_drafts`) as `pending`. The live post, meta and redirect tables are untouched; every propose response says so and returns the `review_url`.
 2. **Preview.** In **WP Admin → Crisp MCP Bridge → Pending Drafts** you see a before/after diff — `wp_text_diff` for post fields (title, content, excerpt, slug), a field table for SEO meta, side-by-side JSON for schema, a row table for redirects — plus a warning if the live item changed after the proposal was made.
@@ -35,7 +52,7 @@ The REST API (`/wp-json/crisp-mcp/v1/`) has **no route to approve, reject, publi
 | Audit log · draft expiry | — | ✅ |
 | Licence gate | none | `CWMB-…` key, up to 5 site activations |
 
-**Not in this repository:** the Pro plugin classes (staging queue, snapshots, diff, audit, redirects, front-end output, licence), the 6 Pro MCP tools and the paid ZIP (`crisp-wp-mcp-bridge-1.0.0.zip`). Those ship with the Polar purchase.
+**Not in this repository:** the Pro plugin classes (staging queue, snapshots, diff, audit, redirects, front-end output, licence), the 6 Pro MCP tools and the paid ZIP (`crisp-wp-mcp-bridge-1.0.0.zip`). Those ship in the Pro ZIP (Polar or Gumroad).
 
 ---
 
@@ -115,7 +132,8 @@ There are no write routes in this edition.
 
 - The plugin was tested against a WordPress function stub + in-memory `$wpdb` harness (PHP logic suite **230/230** in the full build; free edition suite **27/27**), and the MCP server over real JSON-RPC stdio against a local HTTP WordPress stand-in (**17/17** in the full build; free edition **3/3**).
 - **Execution inside a live WordPress installation has not been tested yet** — no WordPress runtime was available in the build environment. The code follows core WordPress APIs (REST, `$wpdb`, `manage_options`, nonces, `wp_hash`/`wp_salt`), but run it on a staging site before production use.
-- Actual card checkout → licence key → activation has not been tested either (that path exists only in the Pro edition).
+- Actual card checkout → licence key → activation has not been tested either (that path exists only in the Polar Pro edition; the Gumroad build is unlocked and has no licence gate).
+- Parts of this product were developed with AI assistance; the author reviewed, edited and tested the code and is responsible for its quality and licensing.
 
 ## Requirements
 
@@ -130,8 +148,8 @@ WordPress is a trademark of the WordPress Foundation. Claude, Claude Desktop, Cu
 
 ## Links
 
-- Live demo (offline WP Admin workflow): https://crisp-studio-hub.pages.dev/crisp-wp-mcp-bridge/demo/
-- Product page: https://crisp-studio-hub.pages.dev/p/crisp-wp-mcp-bridge/
-- Store: https://crisp-studio-hub.pages.dev/
-- Pro checkout (US$39 one-time): https://buy.polar.sh/polar_cl_A416z45SfGHUyNDaRf8l28XY75Ar19I5Iblby1Usj7X
-- Support: a27685608@gmail.com
+- Live demo (offline WP Admin workflow): https://crisp-studio-hub.pages.dev/crisp-wp-mcp-bridge/demo/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge
+- Product page: https://crisp-studio-hub.pages.dev/p/crisp-wp-mcp-bridge/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge
+- Store: https://crisp-studio-hub.pages.dev/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge
+- Pro checkout (US$39 one-time): [Polar](https://buy.polar.sh/polar_cl_A416z45SfGHUyNDaRf8l28XY75Ar19I5Iblby1Usj7X?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge) · [Gumroad](https://8563461999652.gumroad.com/l/crisp-wp-mcp-bridge?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge)
+- Support and refunds: a27685608@gmail.com — digital download, final once downloaded except where a consumer-law withdrawal right applies; a broken or missing file is replaced

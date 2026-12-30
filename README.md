@@ -1,5 +1,7 @@
 # Crisp WP MCP Bridge — Free (read-only) edition
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/crisp-studio-free/crisp-wp-mcp-bridge)
+
 **Give Claude Desktop, Cursor, Claude Code or Codex CLI read-only access to your WordPress posts and pages through a small local MCP server and a scoped bearer token.**
 
 This repository is the **Free edition** of Crisp WP MCP Bridge v1.0.0: a read-only WordPress plugin (WordPress 6.4+, PHP 8.0+) plus a zero-dependency local stdio MCP server (Node.js 18+). It can only read. It has no write routes.
@@ -11,14 +13,15 @@ This repository is the **Free edition** of Crisp WP MCP Bridge v1.0.0: a read-on
 | Step | Where | What you get |
 | --- | --- | --- |
 | 1. Free — this repository | [`plugin/`](plugin/crisp-wp-mcp-bridge) · [`mcp/`](mcp) · [Install](#install) | Read-only WordPress plugin + 2-tool MCP server (`wp_list_content`, `wp_get_content`). No licence key. |
-| 2. Live demo | [Open the WP Admin workflow demo](https://crisp-studio-hub.pages.dev/crisp-wp-mcp-bridge/demo/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge) | Offline walkthrough of Preview → Approve → Undo |
-| 3. Product page | [crisp-studio-hub.pages.dev/p/crisp-wp-mcp-bridge/](https://crisp-studio-hub.pages.dev/p/crisp-wp-mcp-bridge/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge) | Full contents, requirements, licence and refund terms |
-| 4. Pro — US$39 one-time | [Buy on Polar](https://buy.polar.sh/polar_cl_A416z45SfGHUyNDaRf8l28XY75Ar19I5Iblby1Usj7X?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge) · [Buy on Gumroad](https://8563461999652.gumroad.com/l/crisp-wp-mcp-bridge?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge) | Staging queue, snapshot approve, one-click undo, SEO meta, JSON-LD schema, redirects, audit log and all 8 MCP tools |
+| 2. Live demo | [Open the WP Admin workflow demo](https://crisp-studio-hub.pages.dev/crisp-wp-mcp-bridge/demo/?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-wp-mcp-bridge) | Offline walkthrough of Preview → Approve → Undo |
+| 3. Product page | [crisp-studio-hub.pages.dev/p/crisp-wp-mcp-bridge/](https://crisp-studio-hub.pages.dev/p/crisp-wp-mcp-bridge/?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-wp-mcp-bridge) | Full contents, requirements, licence and refund terms |
+| 4. Pro — US$39 one-time | [Buy on Polar](https://buy.polar.sh/polar_cl_A416z45SfGHUyNDaRf8l28XY75Ar19I5Iblby1Usj7X?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-wp-mcp-bridge) · [Buy on Gumroad](https://8563461999652.gumroad.com/l/crisp-wp-mcp-bridge?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-wp-mcp-bridge) | Staging queue, snapshot approve, one-click undo, SEO meta, JSON-LD schema, redirects, audit log and all 8 MCP tools |
+| 5. Listed | [Crisp WP MCP Bridge on mcpservers.org](https://mcpservers.org/servers/crisp-studio-free/crisp-wp-mcp-bridge) | Public MCP server directory listing |
 
 - **Buying on Polar** ($39) gives you a `CWMB-` licence key — up to 5 site activations, self-serve deactivation in the Polar customer portal — and the ZIP is in your Polar receipt and customer portal.
 - **Buying on Gumroad** ($39) gives you the full edition as one unlocked ZIP: no licence key, no activation step, no outbound licence call.
 - **Version:** 1.0.0 · **Free tools:** 2 read-only MCP tools · **Runtime dependencies:** none (Node 18+)
-- **Support:** a27685608@gmail.com · [CS Crisp Studio store](https://crisp-studio-hub.pages.dev/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge)
+- **Support:** a27685608@gmail.com · [CS Crisp Studio store](https://crisp-studio-hub.pages.dev/?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-wp-mcp-bridge)
 
 **Quick start (free, 3 steps)**
 
@@ -156,8 +159,9 @@ WordPress is a trademark of the WordPress Foundation. Claude, Claude Desktop, Cu
 
 ## Links
 
-- Live demo (offline WP Admin workflow): https://crisp-studio-hub.pages.dev/crisp-wp-mcp-bridge/demo/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge
-- Product page: https://crisp-studio-hub.pages.dev/p/crisp-wp-mcp-bridge/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge
-- Store: https://crisp-studio-hub.pages.dev/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge
-- Pro checkout (US$39 one-time): [Polar](https://buy.polar.sh/polar_cl_A416z45SfGHUyNDaRf8l28XY75Ar19I5Iblby1Usj7X?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge) · [Gumroad](https://8563461999652.gumroad.com/l/crisp-wp-mcp-bridge?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge)
+- Listed on mcpservers.org: https://mcpservers.org/servers/crisp-studio-free/crisp-wp-mcp-bridge
+- Live demo (offline WP Admin workflow): https://crisp-studio-hub.pages.dev/crisp-wp-mcp-bridge/demo/?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-wp-mcp-bridge
+- Product page: https://crisp-studio-hub.pages.dev/p/crisp-wp-mcp-bridge/?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-wp-mcp-bridge
+- Store: https://crisp-studio-hub.pages.dev/?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-wp-mcp-bridge
+- Pro checkout (US$39 one-time): [Polar](https://buy.polar.sh/polar_cl_A416z45SfGHUyNDaRf8l28XY75Ar19I5Iblby1Usj7X?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-wp-mcp-bridge) · [Gumroad](https://8563461999652.gumroad.com/l/crisp-wp-mcp-bridge?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-wp-mcp-bridge)
 - Support and refunds: a27685608@gmail.com — digital download, final once downloaded except where a consumer-law withdrawal right applies; a broken or missing file is replaced

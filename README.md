@@ -20,6 +20,14 @@ This repository is the **Free edition** of Crisp WP MCP Bridge v1.0.0: a read-on
 - **Version:** 1.0.0 · **Free tools:** 2 read-only MCP tools · **Runtime dependencies:** none (Node 18+)
 - **Support:** a27685608@gmail.com · [CS Crisp Studio store](https://crisp-studio-hub.pages.dev/?utm_source=github&utm_medium=readme&utm_campaign=crisp-wp-mcp-bridge)
 
+**Quick start (free, 3 steps)**
+
+1. Copy `plugin/crisp-wp-mcp-bridge` into `wp-content/plugins/` and activate **Crisp WP MCP Bridge (Free)**.
+2. Create a token in **Crisp MCP Bridge → Tokens** (it is shown once).
+3. Point your MCP client at `mcp/server.mjs` with `CWMB_WP_URL` and `CWMB_WP_TOKEN`.
+
+Client configs for Claude Desktop, Cursor, Claude Code and Codex CLI are under [Install](#install).
+
 ---
 
 ## How the Pro edition keeps AI edits safe: Preview → Approve → One-click Undo
